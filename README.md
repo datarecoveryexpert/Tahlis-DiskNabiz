@@ -1,71 +1,102 @@
 # Tahlis™ DiskNabız
 
 **Disk sağlığınızın nabzını tutar.** Sabit disk ve SSD'lerinizin S.M.A.R.T.
-verilerini okuyup, teknik tablolar yerine **düz Türkçe** ve anlaşılır bir risk
-raporu sunan ücretsiz Windows uygulaması. **Yalnızca teşhis yapar** (diske
-hiçbir yazma işlemi yapmaz) ve **hiçbir telemetri toplamaz.**
+verilerini okuyup, teknik tablolar yerine **düz Türkçe** bir risk raporu sunan
+ücretsiz Windows uygulaması. **Yalnızca teşhis yapar** (diske hiçbir şey
+yazmaz) ve **telemetri toplamaz.**
 
 ## ⬇️ İndir
 
-### **[➡️ DiskNabız'ı İndir (Windows 10/11, 64-bit)](https://github.com/datarecoveryexpert/disknabiz-downloads/releases/latest/download/DiskNabiz-Setup.exe)**
+### **[➡️ DiskNabız'ı İndir (Windows 10/11, 64-bit)](https://github.com/datarecoveryexpert/Tahlis-DiskNabiz/releases/latest/download/DiskNabiz-Setup.exe)**
 
-Kurulum tamamen Türkçedir. Tüm sürümler için [Releases](https://github.com/datarecoveryexpert/disknabiz-downloads/releases) sayfasına bakın.
+Son sürüm: **1.0.1** (23 Aralık 2026). Ücretsizdir; kayıt ya da lisans anahtarı
+istemez. Tüm sürümler [Releases](https://github.com/datarecoveryexpert/Tahlis-DiskNabiz/releases) sayfasındadır.
 
 > Bu depo yalnızca **kurulum dosyalarını** barındırır. Uygulama kaynak kodu
 > özeldir ve burada yer almaz.
 
+## 📢 1.0.1 güncellemesi yayında
+
+1.0.0 kullanıyorsanız güncellemenizi öneririz: bazı disklerde yanlış "KRİTİK"
+uyarısı veren ya da sorunu gizleyen hatalar giderildi.
+
+- **Herkese ücretsiz:** lisans anahtarı ve etkinleştirme kaldırıldı.
+- **Yeni Genel Bakış:** sıcaklık, çalışma süresi, yıpranma ve yazılan veri tek
+  ekranda; 90 günlük sağlık grafiği ve ipuçlarıyla.
+- **Disk Adam:** diskinizin durumunu yüzünden okuyabileceğiniz maskot.
+- **Daha doğru sonuç:** S.M.A.R.T. değerleri artık diskin markasına göre
+  yorumlanıyor. Okunamayan disk "iyi" değil, "OKUNAMADI" görünüyor.
+- **Her açılışta izin sorusu yok:** yönetici izni kurulumda bir kez alınır.
+- **SMS bildirimi kaldırıldı.** E-posta uyarıları sürüyor.
+
+**Nasıl güncellenir?** Yeni kurulum dosyasını indirip çalıştırın; eskisini
+kaldırmanız gerekmez, ayarlarınız ve disk geçmişiniz korunur.
+
+Tüm değişiklikler: [1.0.1 sürüm notları](https://github.com/datarecoveryexpert/Tahlis-DiskNabiz/releases/tag/v1.0.1)
+
 ## 📸 Ekran Görüntüleri
 
-### Genel Bakış — tek bakışta risk durumu
-Her disk için 4 kademeli risk (Sağlıklı / İzlenmeli / Riskli / Kritik), yüzde
-sağlık skoru ve "ne yapmalısınız?" yönlendirmesi.
+Görüntüler demo modundandır; diskler örnektir.
 
-![Genel Bakış](screenshots/genel-bakis.png)
+### Genel Bakış: diskiniz iyi mi, kötü mü?
+Yüzde sağlık skoru ve beş durum etiketi: ÇOK İYİ, İYİ, DİKKAT, RİSKLİ, KRİTİK.
 
-### Disklerim — ham S.M.A.R.T. verisi, Türkçe açıklamalı
-Tüm diskleriniz tek listede; gelişmiş görünümde ham S.M.A.R.T. değerleri
-İngilizce kodlar yerine Türkçe adlarla, her satırda "ne anlama geliyor?"
-açıklamasıyla.
+![Sağlıklı diskte Genel Bakış](screenshots/genel-bakis.png)
+
+### Sorun çıkarsa: ne olduğu ve ne yapmanız gerektiği
+
+![Kritik diskte Genel Bakış](screenshots/kritik-disk.png)
+
+### Disklerim: ham S.M.A.R.T. verisi, Türkçe açıklamalı
+Merak edenler için ham değerler; Türkçe adlarla ve her satırda "ne anlama
+geliyor?" açıklamasıyla.
 
 ![Disklerim](screenshots/disklerim.png)
 
-### Ayarlar — e-posta / SMS uyarıları
-Disk sağlığı kötüleşince e-posta (SMTP) veya SMS (NetGSM) ile uyarı alın.
-Kimlik bilgileri Windows DPAPI ile şifreli saklanır.
+### Ayarlar: e-posta uyarıları
+Disk sağlığı kötüleşince kendi e-posta hesabınızdan (SMTP) uyarı alın.
+Parolanız Windows DPAPI ile şifreli saklanır.
 
 ![Ayarlar](screenshots/ayarlar.png)
 
 ## ✨ Öne çıkanlar
 
-- **Düz Türkçe risk raporu** — hex tablolar değil, anlaşılır durum kartları
-- **4 kademeli risk + yüzde sağlık skoru** ve eğilim takibi
-- **Tüm disk türleri:** SATA HDD/SSD, NVMe, USB harici — her biri için Türkçe
-  açıklamalı ham S.M.A.R.T.
-- **Marka tanıma:** bağlı diskin markasına göre rozet (Samsung, WD, Seagate,
-  SanDisk, Kingston, Crucial, Toshiba, Transcend, ADATA, Kioxia…)
-- **Sessiz arka plan izleme:** sistem tepsisinde çalışır, kötüleşmede bildirim
-- **E-posta / SMS uyarıları** (şifreli kimlik bilgileri)
-- **Telemetri yok, yalnızca teşhis** — verileriniz cihazınızdan çıkmaz, diske
-  asla yazılmaz
+- **Düz Türkçe risk raporu** ve yüzde sağlık skoru
+- **Geçmiş takibi:** değerlerin zamanla nasıl değiştiğine de bakar
+- **Desteklenen diskler:** SATA HDD/SSD, NVMe ve S.M.A.R.T. verisini ileten USB
+  harici diskler
+- **31 disk markasını tanır**
+- **Sessiz arka plan izleme:** sistem tepsisinde çalışır, durum kötüleşince
+  bildirim gösterir
+- **Rapor:** panoya kopyalayın ya da HTML dosyası olarak kaydedin
 
-## ⚠️ İlk açılışta bir uyarı görebilirsiniz — bu normaldir
+## ⚠️ İlk açılışta bir uyarı görebilirsiniz
 
-Uygulama yeni olduğu için, Windows ilk çalıştırmada **"Windows bilgisayarınızı
-korudu"** uyarısını gösterebilir. Bu, uygulamanın zararlı olduğu anlamına
-gelmez; yalnızca henüz yeterince yaygın indirilmediği içindir. Açmak için:
-**Daha fazla bilgi → Yine de çalıştır.**
+Kurulum dosyası henüz dijital olarak imzalı olmadığı için Windows ilk
+çalıştırmada **"Windows bilgisayarınızı korudu"** uyarısını gösterebilir.
+Dosyayı bu sayfadan indirdiyseniz: **Daha fazla bilgi → Yine de çalıştır.**
+Dosyanın değişmediğini doğrulamak isterseniz SHA-256 özeti sürüm notlarındadır.
 
 ![İlk açılış uyarısı](screenshots/ilk-acilis-uyarisi.png)
 
 ## 🔒 Gizlilik
 
-- **Telemetri yok:** disk seri numaraları ve S.M.A.R.T. değerleri hiçbir
-  sunucuya gönderilmez; tüm veriler yalnızca sizin cihazınızda kalır.
-- **Yalnızca okuma:** uygulama diskinize hiçbir yazma/onarım işlemi yapmaz.
+- **Telemetri yok:** disk seri numaraları ve S.M.A.R.T. değerleri bize ya da
+  başka bir sunucuya gönderilmez. Tek istisna, siz açarsanız kendi e-posta
+  hesabınızdan seçtiğiniz alıcıya giden uyarılardır.
+- **Yalnızca okuma:** uygulama diskinize yazma ya da onarım işlemi yapmaz.
+
+## 💬 Geri bildirim
+
+Hata ve önerileriniz için [issue açabilirsiniz](https://github.com/datarecoveryexpert/Tahlis-DiskNabiz/issues).
+Paylaştığınız ekran görüntüsünde disk seri numarasını kapatmanızı öneririz.
 
 ## İletişim
 
 Web: <https://tahlis.com.tr> · GOLD DATA Teknoloji
 Detaylı Bilgi: https://www.goldverikurtarma.com/disk-nabiz
+
+S.M.A.R.T. okuma için [smartmontools](https://www.smartmontools.org/) 7.5
+(GPL-2.0-or-later) kullanılır.
 
 © 2026 GOLD DATA Teknoloji — Tüm hakları saklıdır.
