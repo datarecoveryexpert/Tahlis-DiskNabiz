@@ -12,9 +12,6 @@ yazmaz) ve **telemetri toplamaz.**
 Son sürüm: **1.0.1** (23 Aralık 2026). Ücretsizdir; kayıt ya da lisans anahtarı
 istemez. Tüm sürümler [Releases](https://github.com/datarecoveryexpert/Tahlis-DiskNabiz/releases) sayfasındadır.
 
-> Bu depo yalnızca **kurulum dosyalarını** barındırır. Uygulama kaynak kodu
-> özeldir ve burada yer almaz.
-
 ## 📢 1.0.1 güncellemesi yayında
 
 1.0.0 kullanıyorsanız güncellemenizi öneririz: bazı disklerde yanlış "KRİTİK"
