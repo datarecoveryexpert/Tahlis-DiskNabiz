@@ -9,7 +9,7 @@
 
 <a href="https://github.com/datarecoveryexpert/Tahlis-DiskNabiz/releases/latest/download/DiskNabiz-Setup.exe"><img src="gorseller/indir.png" width="400" alt="Windows için ücretsiz indir"></a>
 
-Windows 10 / 11 (64 bit) · Sürüm 1.1.0 · [Sürüm notları](https://github.com/datarecoveryexpert/Tahlis-DiskNabiz/releases/latest)
+Windows 10 / 11 (64 bit) · Sürüm 1.1.1 · [Sürüm notları](https://github.com/datarecoveryexpert/Tahlis-DiskNabiz/releases/latest)
 
 </div>
 
@@ -122,7 +122,7 @@ Dosyayı doğrulamak için SHA-256 özeti [sürüm notlarında](https://github.c
 
 </details>
 
-## Sürüm 1.1.0 yenilikleri
+## Sürüm 1.1 yenilikleri
 
 - Yeni sürümler program içinden denetleniyor, indiriliyor ve kuruluyor.
 - Synology ve QNAP cihazlarındaki disklerin sağlık durumu ve sıcaklığı izlenebiliyor (deneme aşamasında). TrueNAS'ta disk listesi ve sıcaklık gösteriliyor.
@@ -132,7 +132,7 @@ Dosyayı doğrulamak için SHA-256 özeti [sürüm notlarında](https://github.c
 
 1.0.0 ve 1.0.1 kullanıcılarının bu sürümü bir kez indirip kurması gerekir. Sonraki sürümler program içinden kurulabilir.
 
-Tüm değişiklikler [sürüm notlarında](https://github.com/datarecoveryexpert/Tahlis-DiskNabiz/releases/tag/v1.1.0) listelenmiştir.
+Tüm değişiklikler [1.1.0](https://github.com/datarecoveryexpert/Tahlis-DiskNabiz/releases/tag/v1.1.0) ve [1.1.1](https://github.com/datarecoveryexpert/Tahlis-DiskNabiz/releases/tag/v1.1.1) sürüm notlarında listelenmiştir.
 
 ## Destek
 
