@@ -9,7 +9,7 @@
 
 <a href="https://github.com/datarecoveryexpert/Tahlis-DiskNabiz/releases/latest/download/DiskNabiz-Setup.exe"><img src="gorseller/indir.png" width="400" alt="Windows için ücretsiz indir"></a>
 
-Windows 10 / 11 (64 bit) · Sürüm 1.0.1 · [Sürüm notları](https://github.com/datarecoveryexpert/Tahlis-DiskNabiz/releases/latest)
+Windows 10 / 11 (64 bit) · Sürüm 1.1.0 · [Sürüm notları](https://github.com/datarecoveryexpert/Tahlis-DiskNabiz/releases/latest)
 
 </div>
 
@@ -99,7 +99,7 @@ Disk değerlerinin tamamını Türkçe adları ve açıklamalarıyla inceleyin, 
 
 DiskNabız diskten yalnızca okuma yapar; yazma, onarım ya da biçimlendirme işlemi içermez.
 
-Disk bilgileriniz bilgisayarınızda saklanır, program telemetri göndermez. E-posta uyarısını açarsanız iletiler yalnızca sizin belirlediğiniz alıcılara gider.
+Disk bilgileriniz bilgisayarınızda saklanır, program telemetri göndermez. E-posta uyarısını açarsanız iletiler yalnızca sizin belirlediğiniz alıcılara gider. Günlük sürüm denetimi disk ya da kimlik bilgisi göndermez ve Ayarlar'dan kapatılabilir.
 
 ## Kurulum
 
@@ -122,15 +122,17 @@ Dosyayı doğrulamak için SHA-256 özeti [sürüm notlarında](https://github.c
 
 </details>
 
-## Sürüm 1.0.1 yenilikleri
+## Sürüm 1.1.0 yenilikleri
 
-- Genel Bakış ekranı yenilendi, 90 günlük sağlık grafiği ve Disk Adam eklendi.
-- S.M.A.R.T. değerleri disk markasına göre yorumlanıyor; bazı disklerde görülen hatalı KRİTİK uyarıları giderildi.
-- Verisi okunamayan diskler OKUNAMADI olarak gösteriliyor.
-- Lisans anahtarı ve etkinleştirme kaldırıldı.
-- SMS bildirimi kaldırıldı, e-posta bildirimi devam ediyor.
+- Yeni sürümler program içinden denetleniyor, indiriliyor ve kuruluyor.
+- Synology ve QNAP cihazlarındaki disklerin sağlık durumu ve sıcaklığı izlenebiliyor (deneme aşamasında). TrueNAS'ta disk listesi ve sıcaklık gösteriliyor.
+- Daha fazla USB disk kutusu ve USB-NVMe dönüştürücü destekleniyor.
+- SAS disklerin hata sayaçları ve kusur listesi değerlendiriliyor.
+- Arka plan taraması uyuyan hard diskleri uyandırmıyor.
 
-Tüm değişiklikler [sürüm notlarında](https://github.com/datarecoveryexpert/Tahlis-DiskNabiz/releases/tag/v1.0.1) listelenmiştir.
+1.0.0 ve 1.0.1 kullanıcılarının bu sürümü bir kez indirip kurması gerekir. Sonraki sürümler program içinden kurulabilir.
+
+Tüm değişiklikler [sürüm notlarında](https://github.com/datarecoveryexpert/Tahlis-DiskNabiz/releases/tag/v1.1.0) listelenmiştir.
 
 ## Destek
 
